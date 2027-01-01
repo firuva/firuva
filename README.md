@@ -3,8 +3,10 @@
 </p>
 
 <p align="center">
-  Привет, я Натан. Пишу софт для Linux, Android и веба.<br>
-  Делаю свой мессенджер и утилиты, которыми пользуюсь сам.
+  Привет, я Натан, разработчик из России 🇷🇺<br>
+  Пишу софт для Linux, Android и веба.<br>
+  Делаю свой мессенджер и утилиты, которыми пользуюсь сам.<br>
+  <sub>Russian developer · This profile is in Russian.</sub>
 </p>
 
 <p align="center">
