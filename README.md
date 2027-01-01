@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/firuva/firuva/main/assets/north.png" width="960" alt="firuva · северное сияние над горами" />
+  <img src="https://raw.githubusercontent.com/firuva/firuva/main/assets/polar.svg" width="960" alt="firuva · северное сияние над горами" />
 </p>
 
 <p align="center">
-  Привет, я Натан, вайб-кодер из России 🇷🇺<br>
-  Делаю свой мессенджер и утилиты, которыми пользуюсь сам.<br>
+  <b>Привет, я Натан!</b> 🇷🇺 Вайб-кодер из России.<br>
+  Делаю OSANTIX, связываю Linux с Discord и учу Android понимать фитнес-браслеты.<br>
   <sub>Russian vibe coder · This profile is in Russian.</sub>
 </p>
 
@@ -21,16 +21,18 @@
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
-<a href="https://github.com/firuva/osantix"><b>OSANTIX</b></a><br><br>
+<a href="https://github.com/firuva/osantix"><img src="https://img.shields.io/badge/ЧАТЫ-101933?style=flat-square&amp;labelColor=101933&amp;color=70EADB" alt="ЧАТЫ"><br><br><b>OSANTIX</b></a><br><br>
 Мессенджер для личных чатов, групп и звонков.
 </td>
 <td width="34%" valign="top" align="center">
-<a href="https://github.com/firuva/cinnamon-activity"><b>Cinnamon Activity</b></a><br><br>
+<a href="https://github.com/firuva/cinnamon-activity"><img src="https://img.shields.io/badge/LINUX-101933?style=flat-square&amp;labelColor=101933&amp;color=B9ADFF" alt="LINUX"><br><br><b>Cinnamon Activity</b></a><br><br>
 Показывает в Discord, чем я занят в Linux и что слушаю.
 </td>
 <td width="33%" valign="top" align="center">
-<a href="https://github.com/firuva/FitBridge"><b>FitBridge</b></a><br><br>
+<a href="https://github.com/firuva/FitBridge"><img src="https://img.shields.io/badge/ANDROID-101933?style=flat-square&amp;labelColor=101933&amp;color=80CDFF" alt="ANDROID"><br><br><b>FitBridge</b></a><br><br>
 Android-приложение для работы с фитнес-браслетами по Bluetooth.
 </td>
 </tr>
 </table>
+
+<p align="center"><sub>🌙　После полуночи коммиты не считаются.</sub></p>
