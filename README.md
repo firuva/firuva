@@ -3,10 +3,9 @@
 </p>
 
 <p align="center">
-  Привет, я Натан, веб-кодер из России 🇷🇺<br>
-  Создаю сайты и веб-приложения.<br>
+  Привет, я Натан, вайб-кодер из России 🇷🇺<br>
   Делаю свой мессенджер и утилиты, которыми пользуюсь сам.<br>
-  <sub>Russian web developer · This profile is in Russian.</sub>
+  <sub>Russian vibe coder · This profile is in Russian.</sub>
 </p>
 
 <p align="center">
