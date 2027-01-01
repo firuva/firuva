@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/firuva/firuva/main/assets/aurora.gif" width="960" alt="firuva · северное сияние над горами" />
+  <img src="https://raw.githubusercontent.com/firuva/firuva/main/assets/north-hd.gif" width="960" alt="firuva · северное сияние над горами" />
 </p>
 
 <p align="center">
